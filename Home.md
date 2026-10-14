@@ -17,6 +17,9 @@ PT-depiler 是一个基于 **Manifest v3** 的浏览器扩展（Web Extension）
 > [!NOTE]
 > 本 Wiki 的界面截图取自开发版构建，其中的站点、下载器、媒体服务器与用户数据**全部是演示用的虚构数据**，不含任何真实账号、passkey 或站点 Cookie。
 
+> [!NOTE]
+> 部分内容整理自项目的 Issue 与 Discussion——例如 [discussion #133](https://github.com/pt-plugins/PT-depiler/discussions/133) 的商店上架与版本更新机制、[discussion #316](https://github.com/pt-plugins/PT-depiler/discussions/316) 的 PTPP 迁移常见问题，以及若干被反复问到的 Issue。这些段落末尾都标了出处，方便回溯原始讨论。
+
 | 能力 | 说明 | 详细文档 |
 |:--|:--|:--|
 | 多站点聚合搜索 | 一次输入，同时检索多个 PT 站点并合并结果；支持按站点分类、自定义搜索方案与结果过滤 | [[使用指引-搜索\|搜索]] |
