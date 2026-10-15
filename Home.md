@@ -6,7 +6,7 @@ PT-depiler 是一个基于 **Manifest v3** 的浏览器扩展（Web Extension）
 |:--|:--|
 | 仓库 | <https://github.com/pt-plugins/PT-depiler> |
 | 站点实时状态 | <https://pt-plugins.github.io/monitor/> |
-| 更新日志 | [CHANGELOG.md](https://github.com/pt-plugins/PT-depiler/blob/master/CHANGELOG.md) |
+| 更新日志 | [Releases](https://github.com/pt-plugins/PT-depiler/releases)（v0.0.6 起；0.0.5 及更早见 [CHANGELOG.md](https://github.com/pt-plugins/PT-depiler/blob/master/CHANGELOG.md)） |
 | 隐私权保护政策 | [privacy-statement.md](https://github.com/pt-plugins/PT-depiler/blob/master/privacy-statement.md) |
 | 问题反馈 | <https://github.com/pt-plugins/PT-depiler/issues/new/choose> |
 

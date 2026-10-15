@@ -49,6 +49,6 @@
 **链接**
 
 - [站点实时状态](https://pt-plugins.github.io/monitor/)
-- [更新日志](https://github.com/pt-plugins/PT-depiler/blob/master/CHANGELOG.md)
+- [更新日志](https://github.com/pt-plugins/PT-depiler/releases)
 - [问题反馈](https://github.com/pt-plugins/PT-depiler/issues)
 - [隐私权保护政策](https://github.com/pt-plugins/PT-depiler/blob/master/privacy-statement.md)
