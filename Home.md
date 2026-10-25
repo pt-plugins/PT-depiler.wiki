@@ -62,6 +62,7 @@ PT-depiler 是一个基于 **Manifest v3** 的浏览器扩展（Web Extension）
 | [使用指引-支持站点列表](/pt-plugins/PT-depiler/wiki/使用指引-支持站点列表) | 到监控页查看站点清单与实时可用性；如何确认某站是否被收录 |
 | [使用指引-搜索](/pt-plugins/PT-depiler/wiki/使用指引-搜索) | 搜索入口、搜索方案、结果过滤、批量操作、搜索结果快照 |
 | [使用指引-高级搜索词](/pt-plugins/PT-depiler/wiki/使用指引-高级搜索词) | `${关键字}\|${ID}` 语法与全部支持的社交数据源 |
+| [使用指引-种子收藏](/pt-plugins/PT-depiler/wiki/使用指引-种子收藏) | 给单个种子打书签、按分类整理，等到站免时集中推送 |
 | [使用指引-下载器与下载管理](/pt-plugins/PT-depiler/wiki/使用指引-下载器与下载管理) | 下载器配置、推送流程、我的下载器、下载历史、辅种任务 |
 | [使用指引-我的数据](/pt-plugins/PT-depiler/wiki/使用指引-我的数据) | 用户数据刷新、字段含义、统计图表与历史时间线 |
 | [使用指引-媒体服务器](/pt-plugins/PT-depiler/wiki/使用指引-媒体服务器) | 媒体服务器接入与媒体库查看 |

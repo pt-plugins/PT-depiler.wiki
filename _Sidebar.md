@@ -18,6 +18,7 @@
 
 - [搜索](/pt-plugins/PT-depiler/wiki/使用指引-搜索)
 - [高级搜索词](/pt-plugins/PT-depiler/wiki/使用指引-高级搜索词)
+- [种子收藏](/pt-plugins/PT-depiler/wiki/使用指引-种子收藏)
 - [下载器与下载管理](/pt-plugins/PT-depiler/wiki/使用指引-下载器与下载管理)
 
 **数据与集成**
