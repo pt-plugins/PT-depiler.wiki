@@ -43,7 +43,7 @@ PT-depiler 是一个基于 **Manifest v3** 的浏览器扩展（Web Extension）
 1. [使用指引-安装与更新](/pt-plugins/PT-depiler/wiki/使用指引-安装与更新) —— 选一种安装方式（扩展商店 / Release 产物 / 从源码构建），并了解从 PT-Plugin-Plus 迁移的入口。
 2. [使用指引-快速上手](/pt-plugins/PT-depiler/wiki/使用指引-快速上手) —— 用最短路径跑通「添加站点 → 配置下载器 → 搜索 → 推送下载」。
 3. [使用指引-站点管理](/pt-plugins/PT-depiler/wiki/使用指引-站点管理) 与 [使用指引-下载器与下载管理](/pt-plugins/PT-depiler/wiki/使用指引-下载器与下载管理) —— 把常用站点和下载器配好。
-4. [使用指引-搜索](/pt-plugins/PT-depiler/wiki/使用指引-搜索) 与 [使用指引-高级搜索词](/pt-plugins/PT-depiler/wiki/使用指引-高级搜索词) —— 掌握搜索入口、搜索方案、结果过滤与高级检索语法。
+4. [使用指引-搜索](/pt-plugins/PT-depiler/wiki/使用指引-搜索)、[使用指引-搜索方案](/pt-plugins/PT-depiler/wiki/使用指引-搜索方案) 与 [使用指引-高级搜索词](/pt-plugins/PT-depiler/wiki/使用指引-高级搜索词) —— 掌握搜索入口、方案编排、结果过滤与高级检索语法。
 5. 想一次性看完整用法，跳到 [使用指引-实战教程](/pt-plugins/PT-depiler/wiki/使用指引-实战教程)。
 
 想先知道它是怎么工作的，看 [工作原理图](/pt-plugins/PT-depiler/wiki/工作原理图)。
@@ -60,7 +60,8 @@ PT-depiler 是一个基于 **Manifest v3** 的浏览器扩展（Web Extension）
 | [使用指引-快速上手](/pt-plugins/PT-depiler/wiki/使用指引-快速上手) | 首次使用的最小可用路径与界面总览 |
 | [使用指引-站点管理](/pt-plugins/PT-depiler/wiki/使用指引-站点管理) | 站点列表、一键导入、编辑站点、用户信息刷新、等级要求 |
 | [使用指引-支持站点列表](/pt-plugins/PT-depiler/wiki/使用指引-支持站点列表) | 到监控页查看站点清单与实时可用性；如何确认某站是否被收录 |
-| [使用指引-搜索](/pt-plugins/PT-depiler/wiki/使用指引-搜索) | 搜索入口、搜索方案、结果过滤、批量操作、搜索结果快照 |
+| [使用指引-搜索](/pt-plugins/PT-depiler/wiki/使用指引-搜索) | 搜索入口、结果过滤、批量操作、搜索结果快照 |
+| [使用指引-搜索方案](/pt-plugins/PT-depiler/wiki/使用指引-搜索方案) | 搜索方案的建法、编辑对话框、站点分类与请求配置 |
 | [使用指引-高级搜索词](/pt-plugins/PT-depiler/wiki/使用指引-高级搜索词) | `${关键字}\|${ID}` 语法与全部支持的社交数据源 |
 | [使用指引-种子收藏](/pt-plugins/PT-depiler/wiki/使用指引-种子收藏) | 给单个种子打书签、按分类整理，等到站免时集中推送 |
 | [使用指引-下载器与下载管理](/pt-plugins/PT-depiler/wiki/使用指引-下载器与下载管理) | 下载器配置、推送流程、我的下载器、下载历史、辅种任务 |
