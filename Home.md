@@ -86,6 +86,8 @@ PT-depiler 是一个基于 **Manifest v3** 的浏览器扩展（Web Extension）
 | [开发指引-构建与发布](/pt-plugins/PT-depiler/wiki/开发指引-构建与发布) | 环境准备、npm scripts、Manifest 生成、静态校验、CI 与发布 |
 | [开发指引-站点定义](/pt-plugins/PT-depiler/wiki/开发指引-站点定义) | `siteMetadata` 字段、schema 选取、选择器与过滤器、覆写方法、提交前检查清单 |
 | [开发指引-数据存储与状态](/pt-plugins/PT-depiler/wiki/开发指引-数据存储与状态) | 各存储介质的分工、配置结构、IndexedDB 表结构、Pinia 持久化 |
+| [开发指引-调试信息页](/pt-plugins/PT-depiler/wiki/开发指引-调试信息页) | 调试器页的全部面板、输出 Pinia 与实例、破坏性重置入口 |
+| [开发指引-调试网络请求](/pt-plugins/PT-depiler/wiki/开发指引-调试网络请求) | 打开 offscreen 文档的 DevTools、抓 request/response、cURL 与 HAR |
 
 ### 通用
 

@@ -45,6 +45,7 @@
 - [站点定义](/pt-plugins/PT-depiler/wiki/开发指引-站点定义)
 - [数据存储与状态](/pt-plugins/PT-depiler/wiki/开发指引-数据存储与状态)
 - [调试信息页](/pt-plugins/PT-depiler/wiki/开发指引-调试信息页)
+- [调试网络请求](/pt-plugins/PT-depiler/wiki/开发指引-调试网络请求)
 - [工作原理图](/pt-plugins/PT-depiler/wiki/工作原理图)
 
 ---
